@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BearsWiki — دانشنامه آزاد</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="config.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo-box">
+        <a href="#Main_Page" style="text-decoration:none;">
+          <div class="logo-icon">🐻</div>
+          <div class="logo-title">BearsWiki</div>
+          <div class="logo-subtitle">دانشنامه آزاد</div>
+        </a>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>ناوبری</h3>
+        <ul>
+          <li><a href="#Main_Page">صفحه اصلی</a></li>
+          <li><a href="#__pages__">فهرست تمام مقالات</a></li>
+          <li><a href="#" id="random-link">مقاله تصادفی</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>مشارکت</h3>
+        <ul>
+          <li id="nav-new-article" style="display:none;"><a href="#__new__">ایجاد مقاله جدید</a></li>
+          <li id="nav-login-hint"><a href="#" id="sidebar-login-btn">ورود با گیت‌هاب</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="main-wrapper">
+      <header class="topbar">
+        <div class="user-links" id="user-area">
+          <button id="login-btn" class="btn">ورود با گیت‌هاب</button>
+        </div>
+
+        <form class="search-form" id="search-form">
+          <input type="text" id="search-input" placeholder="جستجو در BearsWiki...">
+          <button type="submit">جستجو</button>
+        </form>
+      </header>
+
+      <main class="content-box">
+        <div id="flash-box"></div>
+        <div id="app-view">در حال بارگذاری...</div>
+      </main>
+
+      <footer class="footer">
+        قدرت‌گرفته از <strong>BearsWiki</strong> — میزبانی شده روی GitHub Pages
+      </footer>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

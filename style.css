@@ -1,0 +1,178 @@
+:root {
+  --bg-page: #f6f6f6;
+  --bg-content: #ffffff;
+  --border-color: #a7d7f9;
+  --border-subtle: #c8ccd1;
+  --text-main: #202122;
+  --text-muted: #54595d;
+  --link-color: #0645ad;
+  --accent-bg: #eaecf0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  direction: rtl;
+}
+
+a { color: var(--link-color); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.layout { display: flex; min-height: 100vh; }
+
+.sidebar {
+  width: 190px;
+  flex-shrink: 0;
+  padding: 16px 14px;
+  background-color: var(--bg-page);
+  border-left: 1px solid var(--border-color);
+}
+
+.logo-box { text-align: center; margin-bottom: 20px; }
+.logo-icon { font-size: 46px; line-height: 1; }
+.logo-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+  margin-top: 6px;
+}
+.logo-subtitle { font-size: 11px; color: var(--text-muted); }
+
+.sidebar-section { margin-bottom: 18px; }
+.sidebar-section h3 {
+  font-size: 12px;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 3px;
+  margin: 0 0 6px 0;
+  font-weight: normal;
+}
+.sidebar-section ul { list-style: none; padding: 0; margin: 0; }
+.sidebar-section li { margin: 4px 0; font-size: 13px; }
+
+.main-wrapper { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 20px;
+  background: var(--bg-page);
+  border-bottom: 1px solid var(--border-color);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.user-links { display: flex; align-items: center; gap: 12px; font-size: 13px; }
+
+.search-form { display: flex; gap: 4px; }
+.search-form input {
+  padding: 4px 8px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 2px;
+  font-size: 13px;
+  width: 220px;
+}
+.search-form button {
+  padding: 4px 10px;
+  background: var(--accent-bg);
+  border: 1px solid var(--border-subtle);
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.content-box {
+  flex: 1;
+  background: var(--bg-content);
+  padding: 24px 32px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.article-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.article-header h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: normal;
+  margin: 0;
+  color: #000;
+}
+.article-tabs { display: flex; gap: 12px; font-size: 13px; }
+.article-meta { font-size: 12px; color: var(--text-muted); margin-bottom: 16px; }
+
+.wiki-body h1, .wiki-body h2, .wiki-body h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 3px;
+  margin-top: 22px;
+}
+.wiki-body pre {
+  background: #f8f9fa;
+  border: 1px solid var(--border-subtle);
+  padding: 10px;
+  overflow-x: auto;
+  direction: ltr;
+  text-align: left;
+}
+.wiki-body code { background: #f8f9fa; padding: 1px 4px; border-radius: 2px; direction: ltr; }
+
+.flash {
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border: 1px solid;
+  border-radius: 2px;
+}
+.flash.success { background: #d5fdf4; border-color: #14866d; color: #0b4f40; }
+.flash.error { background: #fee7e6; border-color: #d33; color: #7a1212; }
+
+.form-group { margin-bottom: 14px; }
+.form-group label { display: block; font-weight: bold; margin-bottom: 4px; }
+.form-group input[type="text"], .form-group textarea {
+  width: 100%;
+  max-width: 720px;
+  padding: 8px;
+  border: 1px solid var(--border-subtle);
+  font-family: inherit;
+  font-size: 14px;
+}
+.form-group textarea { min-height: 320px; font-family: Consolas, monospace; }
+
+.btn {
+  padding: 6px 14px;
+  background: #3366cc;
+  color: #fff;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.btn:hover { background: #2a4b8d; }
+.btn-secondary {
+  background: var(--accent-bg);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+}
+
+.footer { padding: 12px 24px; font-size: 12px; color: var(--text-muted); background: var(--bg-page); }
+
+@media (max-width: 720px) {
+  .layout { flex-direction: column; }
+  .sidebar { width: 100%; border-left: none; border-bottom: 1px solid var(--border-color); }
+}
