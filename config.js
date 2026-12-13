@@ -4,5 +4,5 @@ window.BEARSWIKI_CONFIG = {
   repo: "Wiki-Bears",                   // نام مخزن گیت‌هاب
   branch: "main",                      // شاخه اصلی (معمولا main)
   clientId: "Iv23liQZplmAZw4Xk9Sk",   // Client ID از GitHub OAuth App
-  oauthWorkerUrl: "https://wiki-bears.pages.dev/" // آدرس Cloudflare Worker
+  oauthWorkerUrl: "https://quiet-mouse-d230.s-jafarnia95.workers.dev/" // آدرس Cloudflare Worker
 };
