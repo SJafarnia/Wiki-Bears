@@ -62,7 +62,7 @@ async function handleOAuthCallback() {
 
 function startLogin() {
   const redirectUri = window.location.origin + window.location.pathname;
-  const url = `https://github.com/login/oauth/authorize?client_id=${cfg.clientId}&scope=public_repo&redirect_uri=${encodeURIComponent(redirectUri)}`;
+  const url = `https://github.com/login/oauth/authorize?client_id=${cfg.clientId}&redirect_uri=${encodeURIComponent(redirectUri)}`;
   window.location.href = url;
 }
 
